@@ -21,6 +21,6 @@ API疎通確認のためのHello World APIを作成。
 
 ## 動作確認
 
-Postmanでhttp://localhost/api/helloにGETリクエストを送信
+PostmanでGETリクエストを送信
 
 <img width="953" height="709" alt="Image" src="https://github.com/user-attachments/assets/ddaaaa6f-b47f-492f-bf76-424ded96abb3" />
